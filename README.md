@@ -1,6 +1,6 @@
 <h1 align="left">About me</h1>
 
-M2 student — Intelligence et Sécurité des Objets Connectés (ISOC), Faculté des Sciences de Meknès 
+SM2 student — Intelligence and Security of Connected Objects (ISOC), Faculty of Sciences of Meknès 
 Looking for a 6-month PFE internship starting early 2027 — Embedded Systems / IoT / Embedded Security
 
 Currently building: real-time IoT nodes and wireless sensor networks (Zigbee, embedded C/C++) for smart systems. 
