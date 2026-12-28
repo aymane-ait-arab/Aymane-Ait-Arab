@@ -1,62 +1,66 @@
-<h1 align="left">About me</h1>
+<p align="center">
+  <img src="./assets/banner.svg" alt="Aymane Ait Arab - Embedded Systems, IoT and Security" width="100%"/>
+</p>
 
-SM2 student — Intelligence and Security of Connected Objects (ISOC), Faculty of Sciences of Meknès 
-Looking for a 6-month PFE internship starting early 2027 — Embedded Systems / IoT / Embedded Security
+<p align="center">
+  <a href="https://www.linkedin.com/in/aymane-aitarab"><img src="https://img.shields.io/badge/LinkedIn-aymane--aitarab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:aymanearab17@gmail.com"><img src="https://img.shields.io/badge/Email-aymanearab17%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-PFE%20Feb%202027-22d3ee?style=for-the-badge" alt="Open to PFE"/>
+</p>
 
-Currently building: real-time IoT nodes and wireless sensor networks (Zigbee, embedded C/C++) for smart systems. 
-Specializing in: embedded systems security, IoT architectures, and RTOS-based firmware. 
-Open to collaborate on: embedded security projects, IoT prototypes, or PFE research opportunities. 
-Stack: C · C++ · Python · RIOT OS · FreeRTOS · ESP32 · Arduino · Zigbee. 
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
+## About
 
+M2 student in **Intelligence et Sécurité des Objets Connectés** at the Faculté des Sciences de Meknès.
+I build embedded and IoT systems: firmware in C/C++, wireless sensor networks, real-time nodes.
+I am looking for a **6-month PFE internship starting February 2027** in embedded systems, IoT or embedded security (Morocco and France).
 
----
+## Stack
 
-## 🌐 Socials:
+**Embedded & IoT**
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square)
+![RIOT OS](https://img.shields.io/badge/RIOT_OS-FF4500?style=flat-square)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aymanearab17@gmail.com)
+**Protocols**
+![Zigbee](https://img.shields.io/badge/Zigbee-EB1E2D?style=flat-square&logo=zigbee&logoColor=white)
+![BLE](https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![UART](https://img.shields.io/badge/UART-555555?style=flat-square)
+![I2C](https://img.shields.io/badge/I2C-555555?style=flat-square)
+![SPI](https://img.shields.io/badge/SPI-555555?style=flat-square)
+![CAN](https://img.shields.io/badge/CAN-555555?style=flat-square)
 
----
+**Languages**
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-CC0000?style=flat-square)
 
-## 💻 Tech Stack
+## Featured projects
 
-**Languages**  
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-00599C?style=for-the-badge&logo=microchip&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
-
-**Embedded & IoT**  
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![RIOT OS](https://img.shields.io/badge/RIOT_OS-17181E?style=for-the-badge&logo=linux&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-0052CC?style=for-the-badge&logo=freertos&logoColor=white)
-
-**Wireless & Networks**  
-![Zigbee](https://img.shields.io/badge/Zigbee-EB0400?style=for-the-badge&logo=zigbee&logoColor=white)
-![Bluetooth](https://img.shields.io/badge/Bluetooth-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)
-![WiFi](https://img.shields.io/badge/WiFi-000000?style=for-the-badge&logo=wifi&logoColor=white)
-
-**Databases & Tools**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-
----
-
-<h2 align="left">📌 Pinned</h2>
-
-| Project | Description | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| [smart-parking-iot](./smart-parking-iot) | Real-time 2-spot IoT parking monitor | ESP32-S3, RIOT OS, HC-SR04, Python |
-| [zigbee-smart-crosswalk](./zigbee-smart-crosswalk) | 3-node wireless pedestrian crossing network | XBee S2C, Zigbee, ESP32-S3, Arduino, MAX7219 |
-| [zumo-obstacle-robot](./zumo-obstacle-robot) | Reactive obstacle-avoidance + Bluetooth-controlled robot | Arduino, Zumo Shield, HC-05, HC-SR04 |
+| [smart-parking-iot](https://github.com/aymane-ait-arab/smart-parking-iot) | Real-time 2-spot IoT parking monitor | ESP32-S3, RIOT OS, HC-SR04, Python |
+| [zigbee-smart-crosswalk](https://github.com/aymane-ait-arab/zigbee-smart-crosswalk) | 3-node wireless pedestrian crossing network | XBee S2C, Zigbee, ESP32-S3, Arduino, MAX7219 |
+| [zumo-obstacle-robot](https://github.com/aymane-ait-arab/zumo-obstacle-robot) | Reactive obstacle-avoidance and Bluetooth-controlled robot | Arduino, Zumo Shield, HC-05, HC-SR04 |
+| [expense-manager-android](https://github.com/aymane-ait-arab/expense-manager-android) | Android expense manager | Java, Android Studio |
 
----
+> Replace the repository links above if any repository name differs on your account.
 
-🎓 M2 student — *Intelligence et Sécurité des Objets Connectés*, Faculté des Sciences de Meknès
-🔍 Looking for a 6-month **PFE internship** starting early 2027 — Embedded Systems / IoT / Embedded Security
-📍 Meknès, Morocco
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aymane-ait-arab/aymane-ait-arab/output/github-contribution-grid-snake-dark.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/aymane-ait-arab/aymane-ait-arab/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</p>
+
+<p align="center"><sub>Currently exploring IoT security: Zigbee and BLE vulnerability analysis.</sub></p>

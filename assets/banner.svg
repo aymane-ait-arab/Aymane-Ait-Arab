@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Aymane Ait Arab - Embedded Systems, IoT and Security">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/><stop offset="1" stop-color="#0f1b2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1b2a42" stroke-width="1"/>
+    </pattern>
+    <clipPath id="t1"><rect x="60" y="150" width="0" height="40"><animate attributeName="width" values="0;640;640;0;0" keyTimes="0;0.2;0.3;0.301;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t2"><rect x="60" y="150" width="0" height="40"><animate attributeName="width" values="0;0;640;640;0;0" keyTimes="0;0.33;0.53;0.63;0.631;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t3"><rect x="60" y="150" width="0" height="40"><animate attributeName="width" values="0;0;640;640;0;0" keyTimes="0;0.66;0.86;0.97;0.971;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="1000" height="300" fill="url(#bg)"/>
+  <rect width="1000" height="300" fill="url(#grid)" opacity="0.6">
+    <animate attributeName="opacity" values="0.35;0.7;0.35" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- circuit traces with travelling pulses -->
+  <g fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.55" stroke-linecap="round">
+    <path id="p1" d="M1000 40 H860 L820 80 H700"/>
+    <path id="p2" d="M1000 120 H900 L860 160 H760 L730 190 H640"/>
+    <path id="p3" d="M1000 240 H880 L840 200 H800"/>
+    <path id="p4" d="M1000 280 H700 L670 250 H560"/>
+  </g>
+  <g fill="#a78bfa" opacity="0.9">
+    <circle r="4" filter="url(#glow)"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+    <circle r="4" filter="url(#glow)"><animateMotion dur="5s" begin="1s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+    <circle r="4" filter="url(#glow)"><animateMotion dur="3.5s" begin="0.5s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+    <circle r="4" filter="url(#glow)"><animateMotion dur="4.5s" begin="2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+  </g>
+  <!-- chip -->
+  <g transform="translate(790 95)">
+    <rect width="110" height="110" rx="12" fill="#0b1424" stroke="url(#accent)" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="30" y="30" width="50" height="50" rx="6" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="55" y="62" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#22d3ee">MCU</text>
+    <g stroke="#22d3ee" stroke-width="2">
+      <path d="M25 -10v10M45 -10v10M65 -10v10M85 -10v10M25 110v10M45 110v10M65 110v10M85 110v10M-10 25h10M-10 45h10M-10 65h10M-10 85h10M110 25h10M110 45h10M110 65h10M110 85h10"/>
+    </g>
+  </g>
+
+  <!-- title -->
+  <text x="60" y="95" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="54" fill="#f1f5f9">Aymane Ait Arab</text>
+  <rect x="60" y="112" width="0" height="3" fill="url(#accent)"><animate attributeName="width" from="0" to="320" dur="1.6s" fill="freeze"/></rect>
+  <text x="60" y="140" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#7dd3fc">EMBEDDED SYSTEMS / IoT / SECURITY</text>
+
+  <!-- typed lines -->
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="22" fill="#e2e8f0">
+    <g clip-path="url(#t1)"><text x="60" y="182">&gt; Firmware in C/C++ on ESP32 &amp; RIOT OS</text></g>
+    <g clip-path="url(#t2)"><text x="60" y="182">&gt; Wireless: Zigbee, BLE, MQTT, UART, CAN</text></g>
+    <g clip-path="url(#t3)"><text x="60" y="182">&gt; Looking for a 6-month PFE from Feb 2027</text></g>
+  </g>
+
+  <text x="60" y="262" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#64748b">M2 ISOC · Faculté des Sciences de Meknès · Morocco</text>
+</svg>
