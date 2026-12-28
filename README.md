@@ -12,7 +12,7 @@
 
 ## About
 
-M2 student in **Intelligence et Sécurité des Objets Connectés** at the Faculté des Sciences de Meknès.
+M2 student in Intelligence and Security of Connected Objects (ISOC) at the Faculty of Sciences of Meknès.
 I build embedded and IoT systems: firmware in C/C++, wireless sensor networks, real-time nodes.
 I am looking for a **6-month PFE internship starting February 2027** in embedded systems, IoT or embedded security (Morocco and France).
 
