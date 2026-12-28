@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Featured projects">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="1" stop-color="#0f1b2e"/></linearGradient></defs>
+<rect width="1000" height="330" rx="14" fill="url(#bg)"/>
+<text x="40" y="42" font-family="Georgia,serif" font-style="italic" font-size="26" fill="#f1f5f9">Featured projects</text>
+<g transform="translate(40 70)"><rect width="450" height="110" rx="12" fill="#0b1424" stroke="#22d3ee" stroke-width="1.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="6" height="110" rx="3" fill="#22d3ee"/>
+<text x="26" y="38" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#22d3ee">smart-parking-iot</text>
+<text x="26" y="64" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#e2e8f0">Real-time 2-spot parking monitor</text>
+<text x="26" y="90" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#64748b">ESP32-S3 · RIOT OS · HC-SR04 · Python</text></g>
+<g transform="translate(510 70)"><rect width="450" height="110" rx="12" fill="#0b1424" stroke="#a78bfa" stroke-width="1.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="4s" begin="0.7s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="6" height="110" rx="3" fill="#a78bfa"/>
+<text x="26" y="38" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#a78bfa">zigbee-smart-crosswalk</text>
+<text x="26" y="64" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#e2e8f0">3-node wireless pedestrian crossing</text>
+<text x="26" y="90" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#64748b">XBee S2C · Zigbee · ESP32-S3 · MAX7219</text></g>
+<g transform="translate(40 200)"><rect width="450" height="110" rx="12" fill="#0b1424" stroke="#34d399" stroke-width="1.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="4s" begin="1.4s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="6" height="110" rx="3" fill="#34d399"/>
+<text x="26" y="38" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#34d399">zumo-obstacle-robot</text>
+<text x="26" y="64" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#e2e8f0">Obstacle avoidance + Bluetooth control</text>
+<text x="26" y="90" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#64748b">Arduino · Zumo · HC-05 · HC-SR04</text></g>
+<g transform="translate(510 200)"><rect width="450" height="110" rx="12" fill="#0b1424" stroke="#fbbf24" stroke-width="1.5"><animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="4s" begin="2.0999999999999996s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="6" height="110" rx="3" fill="#fbbf24"/>
+<text x="26" y="38" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#fbbf24">expense-manager-android</text>
+<text x="26" y="64" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#e2e8f0">Android expense manager</text>
+<text x="26" y="90" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#64748b">Java · Android Studio</text></g>
+</svg>
